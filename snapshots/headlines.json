@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other · hawkish",
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "mideast · Geopolitics",
+      "source": "Aljazeera",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "us · Inflation",
       "source": "Cnbc",
-      "score": 0.1,
+      "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "fed · Rate Policy",
+      "source": "Marketwatch",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "mideast · Geopolitics · risk off",
+      "source": "Bbc World, Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "mideast · Geopolitics · risk off",
+      "source": "Aljazeera",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "israel · Geopolitics",
       "source": "Bbc World",
-      "score": 0.1,
+      "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-11-27T16:56:02Z",
+      "ts": "2026-11-29T18:31:22Z",
       "title": "mideast · Geopolitics",
       "source": "Bbc World",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "mideast · Geopolitics · risk off",
       "source": "Bbc World",
-      "score": 0.1,
+      "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "mideast · Geopolitics · risk off",
       "source": "Bbc World",
-      "score": 0.1,
+      "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-27T16:56:02Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
+      "ts": "2026-11-29T18:31:22Z",
+      "title": "israel · Geopolitics",
+      "source": "Bbc World",
+      "score": 0.3,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-11-29T09:53:53.050895Z"
+  "written_at": "2026-11-29T18:32:03.557097Z"
 }
