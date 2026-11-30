@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-11-30T10:16:08Z",
-      "title": "israel · Geopolitics",
-      "source": "Bbc World",
-      "score": 0.3,
+      "ts": "2026-11-30T23:31:25Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-30T10:16:08Z",
-      "title": "mideast · Geopolitics · risk off",
-      "source": "Bbc World",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-11-30T10:16:08Z",
+      "ts": "2026-11-30T23:31:25Z",
       "title": "global · Other",
       "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-30T10:16:08Z",
+      "ts": "2026-11-30T23:31:25Z",
       "title": "global · Other",
       "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-30T10:16:08Z",
+      "ts": "2026-11-30T23:31:25Z",
       "title": "global · Other",
       "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-30T10:16:08Z",
+      "ts": "2026-11-30T23:31:25Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-11-30T23:31:25Z",
       "title": "global · Other",
       "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-30T10:16:08Z",
-      "title": "mideast · Geopolitics · risk off",
-      "source": "Bbc World",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-11-30T10:16:08Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-11-30T10:16:08Z",
+      "ts": "2026-11-30T23:31:25Z",
       "title": "mideast · Geopolitics",
       "source": "Bbc World",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-11-30T10:16:08Z",
+      "ts": "2026-11-30T23:31:25Z",
       "title": "global · Other",
-      "source": "Aljazeera",
+      "source": "Bbc World",
       "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-11-30T23:31:25Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-11-30T23:31:25Z",
+      "title": "mideast · Geopolitics",
+      "source": "Cnbc",
+      "score": 0.3,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-11-30T10:18:02.715446Z"
+  "written_at": "2026-11-30T23:32:01.118374Z"
 }
