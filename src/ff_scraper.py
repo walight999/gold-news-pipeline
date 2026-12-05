@@ -292,6 +292,12 @@ def scrape_ff_html(
     if not html:
         log.warning("FF scrape: every impersonation failed for %s", url)
         return []
+    return parse_ff_html(html, url)
+
+
+def parse_ff_html(html: str, url: str = CALENDAR_URL) -> list[dict[str, Any]]:
+    """FF calendar page HTML (fetched directly or via an Apify unblocker) →
+    FF-JSON-shaped dicts. [] when the page has no calendar table."""
     soup = BeautifulSoup(html, "lxml")
     table = soup.find("table", class_="calendar__table")
     if not table:
