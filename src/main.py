@@ -2606,6 +2606,40 @@ def _cap_translation_cache(store: Store, max_rows: int) -> int:
     return removed
 
 
+def _ff_next_week_via_apify(store) -> list:
+    """Last resort for the Week Ahead data: FF's Cloudflare 403s GitHub runner
+    IPs on every impersonation some weekends (2026-12-05) while a home IP gets
+    200. Fetch the next-week page through the apify_recover unblocker actor
+    (same one FXStreet uses, ~$0.0015/call). [] when Apify is unset, the
+    budget is exhausted, or the page didn't parse."""
+    token = os.environ.get("APIFY_TOKEN", "")
+    src_cfg, _, _ = _load_configs()
+    rc = src_cfg.get("apify_recover") or {}
+    if not token or not rc.get("actor_id"):
+        return []
+    from . import apify_budget, apify_source, ff_scraper
+    if apify_budget.read_cached(store)[0] == apify_budget.EXHAUSTED:
+        log.warning("FF via Apify skipped — Apify budget exhausted")
+        return []
+    try:
+        body = apify_source.fetch_url_via_proxy(
+            token, str(rc["actor_id"]), ff_scraper.CALENDAR_URL,
+            input_key=str(rc.get("input_key", "url")),
+            url_as_object=bool(rc.get("url_as_object", False)),
+            url_as_list=bool(rc.get("url_as_list", False)),
+            body_field=rc.get("body_field") or None,
+            payload_extra=rc.get("payload_extra") or None)
+        if not body:
+            return []
+        events = cal.parse_ff_payload(ff_scraper.parse_ff_html(body.decode("utf-8", "replace")))
+        next_week = cal.filter_next_week_ict(events)
+        log.info("FF via Apify: %d events, %d in next week", len(events), len(next_week))
+        return next_week
+    except Exception:
+        log.exception("FF via Apify failed")
+        return []
+
+
 async def run_weekly_preview() -> int:
     """Saturday-morning preview of next week's economic releases.
 
@@ -2656,6 +2690,8 @@ async def run_weekly_preview() -> int:
                          len(scraped_events), len(next_week))
         except Exception as e:
             log.warning("FF HTML scrape failed: %s", e)
+    if not next_week:
+        next_week = _ff_next_week_via_apify(store)
 
     countries = tuple(cal_cfg.get("daily_currencies", cal.DEFAULT_DAILY_COUNTRIES))
     impacts   = tuple(cal_cfg.get("daily_impacts",    cal.DEFAULT_DAILY_IMPACTS))
@@ -3030,10 +3066,13 @@ async def run_calendar_check() -> int:
     if is_weekend_ict():
         # Saturday ICT starts Friday 17:00 UTC — US-afternoon Fed / Trump
         # speeches still happen then. Run ONLY the speech step on UTC Friday.
+        rc = 0
         if now_utc().weekday() == 4:
-            return await _speech_only_run()
-        log.info("weekend (ICT) — skipping calendar_check")
-        return 0
+            rc = await _speech_only_run()
+        else:
+            log.info("weekend (ICT) — skipping calendar_check")
+        await _weekly_preview_catchup(now_ict())
+        return rc
     _, _, sched_cfg = _load_configs()
     cal_cfg = sched_cfg.get("calendar", {})
 
@@ -3358,6 +3397,54 @@ def _calendar_daily_needs_catchup(store, ict_now, events, cal_cfg) -> bool:
         return False
     ok, _ = quota_allows(store, PRIORITY_BRIEFING)
     return ok
+
+
+# weekly_preview's main slot is Sat 06:00 ICT (one dispatch). Catch up from
+# Sat 06:20 for the rest of the weekend; the Mon 04:00 cron stays as backup.
+_WEEKLY_CATCHUP_START = (6, 20)
+
+
+def _weekly_preview_catchup_due(ict_now) -> bool:
+    """Time gate only: weekend, after the main slot, and only the calendar_check
+    in minutes :20-:29 of each hour (first try 06:20) — a weekend where FF has
+    no next-week data must not re-fetch FF every 10 min."""
+    if ict_now.weekday() not in (5, 6) or not 20 <= ict_now.minute < 30:
+        return False
+    if ict_now.weekday() == 5 and (ict_now.hour, ict_now.minute) < _WEEKLY_CATCHUP_START:
+        return False
+    return True
+
+
+def _weekly_preview_needs_catchup(store, ict_now) -> bool:
+    """True when this weekend's Week Ahead card hasn't been delivered.
+    Mirrors run_weekly_preview's own skip condition (LINE sent + email sent
+    or disabled) and the quota gate it pushes under."""
+    from . import newsletter
+    target_mon = cal.next_workweek_monday_ict(ict_now).strftime("%Y-%m-%d")
+    line_done = bool(store.get("sent_log", (f"weekly:{target_mon}", "weekly_preview")))
+    if line_done and (not newsletter.enabled() or newsletter.already_sent(store, target_mon)):
+        return False
+    ok, _ = quota_allows(store, PRIORITY_BRIEFING)
+    return ok
+
+
+async def _weekly_preview_catchup(ict_now) -> None:
+    """The Sat 06:00 ICT preview is ONE dispatch in the shared gold-news
+    concurrency group; a newer queued run (eod-recap at the same minute,
+    2026-12-05) cancels it before it starts. Re-attempt from calendar_check.
+    Idempotent: run_weekly_preview re-checks sent_log itself."""
+    if not _weekly_preview_catchup_due(ict_now):
+        return
+    try:
+        store = Store.from_env()
+        store.connect()
+        store.load_all()
+        if not _weekly_preview_needs_catchup(store, ict_now):
+            return
+        log.info("weekly_preview not sent yet — catching up from calendar_check")
+        await run_weekly_preview()
+    except Exception:
+        log.exception("weekly_preview catch-up failed")
 
 
 def _watchdog_source_id(warning_type: str) -> str:

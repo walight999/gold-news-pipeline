@@ -27,6 +27,8 @@ jobs:
       GSHEET_ID:          ${{ secrets.GSHEET_ID }}
       GSHEET_CREDS:       ${{ secrets.GSHEET_CREDS }}
       # CHUM News Bot (Telegram) — week-ahead card (T0-5). Env-gated no-op.
+      # FF next-week page via the Apify unblocker when FF 403s the runner.
+      APIFY_TOKEN:        ${{ secrets.APIFY_TOKEN }}
       NEWS_BOT_WEBHOOK_URL: ${{ secrets.NEWS_BOT_WEBHOOK_URL }}
       NEWS_BOT_SECRET:      ${{ secrets.NEWS_BOT_SECRET }}
       # Gold Week Ahead email (src/newsletter.py). Env-gated no-op when unset.

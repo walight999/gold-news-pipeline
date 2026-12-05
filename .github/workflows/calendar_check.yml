@@ -42,6 +42,8 @@ jobs:
       ANTHROPIC_API_KEY:  ${{ secrets.ANTHROPIC_API_KEY }}
       GEMINI_API_KEY:     ${{ secrets.GEMINI_API_KEY }}
       # CHUM News Bot (Telegram) — pre T-15 + post Released-News cards.
+      # FF next-week page via the Apify unblocker when FF 403s the runner.
+      APIFY_TOKEN:        ${{ secrets.APIFY_TOKEN }}
       NEWS_BOT_WEBHOOK_URL: ${{ secrets.NEWS_BOT_WEBHOOK_URL }}
       NEWS_BOT_SECRET:      ${{ secrets.NEWS_BOT_SECRET }}
       # Alert-bot next-event window gate (push_next_event_window). Env-gated.
