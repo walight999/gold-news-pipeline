@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-04T16:55:56Z",
+      "ts": "2026-12-06T22:35:55Z",
       "title": "global · Other",
-      "source": "Bbc World",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "boj · Rate Policy",
+      "source": "Financialjuice",
+      "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "us · Inflation",
+      "source": "Financialjuice",
+      "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "israel · Geopolitics",
-      "source": "Bbc World",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-04T16:55:56Z",
-      "title": "russia · Geopolitics · risk on",
-      "source": "Bbc World",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-04T16:55:56Z",
+      "ts": "2026-12-06T22:35:55Z",
       "title": "mideast · Geopolitics · risk off",
-      "source": "Bbc World",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "mideast · Geopolitics · risk off",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "ukraine · Geopolitics",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "mideast · Geopolitics · risk off",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "mideast · Geopolitics · risk off",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "ukraine · Geopolitics",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-06T22:35:55Z",
+      "title": "russia · Geopolitics · risk on",
+      "source": "Financialjuice",
       "score": 0.3,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-06T15:52:51.623394Z"
+  "written_at": "2026-12-06T22:38:57.058749Z"
 }
