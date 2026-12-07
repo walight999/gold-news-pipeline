@@ -1,12 +1,12 @@
 {
-  "ts": "2026-12-06T01:32:26.129887+00:00",
+  "ts": "2026-12-07T01:46:52.776370+00:00",
   "odds": {
     "fed_decision": 0.0155,
-    "fed_cuts_2026": 0.9865,
-    "fed_hike_2026": 0.984,
-    "emergency_cut": 0.012,
-    "recession": 0.027,
+    "fed_cuts_2026": 0.989,
+    "fed_hike_2026": 0.9875,
+    "emergency_cut": 0.01,
+    "recession": 0.025,
     "shutdown": 0.225,
-    "gold_target": 0.915
+    "gold_target": 0.83
   }
 }
