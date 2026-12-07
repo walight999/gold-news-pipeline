@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-07T03:56:03Z",
+      "ts": "2026-12-07T15:56:00Z",
       "title": "global · Other",
       "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "boj · Rate Policy",
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "us · Geopolitics",
       "source": "Financialjuice",
-      "score": 0.5,
+      "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T03:56:03Z",
+      "ts": "2026-12-07T15:56:00Z",
       "title": "us · Inflation",
       "source": "Financialjuice",
       "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "mideast · Geopolitics · risk off",
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "ecb · Rate Policy",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "global · Other · risk on",
+      "source": "Financialjuice",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "mideast · Geopolitics",
       "source": "Financialjuice",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "mideast · Geopolitics · risk off",
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "global · Other",
       "source": "Financialjuice",
-      "score": 0.3,
+      "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "ukraine · Geopolitics",
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "global · Other · hawkish",
       "source": "Financialjuice",
-      "score": 0.3,
+      "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "mideast · Geopolitics · risk off",
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "global · Other",
       "source": "Financialjuice",
-      "score": 0.3,
+      "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "mideast · Geopolitics · risk off",
+      "ts": "2026-12-07T15:56:00Z",
+      "title": "global · Other",
       "source": "Financialjuice",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "ukraine · Geopolitics",
-      "source": "Financialjuice",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-07T03:56:03Z",
-      "title": "russia · Geopolitics · risk on",
-      "source": "Financialjuice",
-      "score": 0.3,
+      "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-07T04:01:15.477812Z"
+  "written_at": "2026-12-07T15:58:26.753972Z"
 }
