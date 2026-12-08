@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-07T15:56:00Z",
+      "ts": "2026-12-08T04:51:34Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T15:56:00Z",
-      "title": "us · Geopolitics",
-      "source": "Financialjuice",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-07T15:56:00Z",
-      "title": "us · Inflation",
-      "source": "Financialjuice",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-07T15:56:00Z",
-      "title": "ecb · Rate Policy",
-      "source": "Financialjuice",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-07T15:56:00Z",
-      "title": "global · Other · risk on",
-      "source": "Financialjuice",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-07T15:56:00Z",
+      "ts": "2026-12-08T04:51:34Z",
       "title": "mideast · Geopolitics",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T15:56:00Z",
+      "ts": "2026-12-08T04:51:34Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T15:56:00Z",
-      "title": "global · Other · hawkish",
-      "source": "Financialjuice",
+      "ts": "2026-12-08T04:51:34Z",
+      "title": "global · Other",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T15:56:00Z",
+      "ts": "2026-12-08T04:51:34Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-07T15:56:00Z",
+      "ts": "2026-12-08T04:51:34Z",
+      "title": "israel · Geopolitics",
+      "source": "Bbc World",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-08T04:51:34Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-08T04:51:34Z",
+      "title": "mideast · Geopolitics",
+      "source": "Bbc World",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-08T04:51:34Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-08T04:51:34Z",
+      "title": "global · Other",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-07T15:58:26.753972Z"
+  "written_at": "2026-12-08T04:54:55.825999Z"
 }
