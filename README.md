@@ -53,6 +53,8 @@ reliable cron, drive `news-cron` from a Google Apps Script trigger via
 | `GSHEET_ID` | yes | Google Sheet ID for state tabs |
 | `GSHEET_CREDS` | yes | Service-account JSON (full file pasted in) |
 | `FRED_API_KEY` | optional | Enables actual values + surprise calc in post-release alerts. Free signup at https://fred.stlouisfed.org/docs/api/api_key.html |
+| `BLS_API_KEY` | optional | Official BLS actuals (CPI/PPI/jobs) work WITHOUT a key at BLS's keyless daily limit; a free key (https://data.bls.gov/registrationEngine/) raises the limit and uses BLS's own percent-change figures. |
+| `BEA_API_KEY` | optional | Official BEA actuals (GDP q/q, GDP price index, PCE price index, personal income/spending). Without it those events get no official actual (FRED/directional fallback). Free key: https://apps.bea.gov/API/signup/ — add it under Settings → Secrets and variables → Actions → New repository secret `BEA_API_KEY`. |
 | `ANTHROPIC_API_KEY` | optional | Claude Haiku for higher-quality Thai translation (finance jargon + correct proper-noun forms like ทรัมป์ / ปูติน / สี จิ้นผิง). Falls back to free Google Translate when unset. |
 
 ## Google Sheet tabs (auto-created on first run)
@@ -189,9 +191,53 @@ Higher inflation lifts USD/yields
 16 series supported — CPI / Core CPI / PCE / Core PCE / PPI / Core PPI /
 Retail Sales / Durable Goods / NFP / Unemployment Rate / Initial Claims /
 Continuing Claims / Building Permits / Housing Starts / GDP q/q /
-Fed Funds. For non-FRED series (ISM PMIs, flash PMIs, etc.), the
-pipeline falls back to **ForexFactory HTML scrape** via `curl_cffi`
-(safari17_0 impersonation bypasses Cloudflare) to pull the actual value.
+Fed Funds.
+
+## Official-source actuals (since 2026-12-10)
+
+The ForexFactory calendar **web page** answers every automated request with
+HTTP 403 since ~2026-12-02 — FF refuses automated access and the pipeline does
+not try to get around it. The FF weekly JSON feed (schedule + forecast) is a
+separate published feed and is unaffected. Released-card actuals now come from
+the publishing agency (`src/official_actuals.py`), in this order:
+
+1. **Official** — BLS Public Data API v2, the Fed's FOMC statement page, BEA API.
+2. **FRED** — series the official provider doesn't map (claims, retail sales,
+   durables, housing) or when the agency hasn't updated yet.
+3. FF page scrape — kept in the code, **off** (`calendar.ff_actuals_scrape_enabled: false`).
+4. Directional-only card.
+
+| FF title (USD) | Source | Series / page | Shown as |
+|---|---|---|---|
+| CPI m/m · Core CPI m/m | BLS | CUSR0000SA0 · CUSR0000SA0L1E (SA, m/m 1dp) | `0.3%` |
+| CPI y/y · Core CPI y/y | BLS | CUUR0000SA0 · CUUR0000SA0L1E (NSA vs 12 mo earlier) | `2.9%` |
+| PPI m/m · Core PPI m/m | BLS | WPSFD4 · WPSFD49104 (final demand / less foods & energy) | `0.1%` |
+| Non-Farm Employment Change | BLS | CES0000000001 (monthly diff, thousands) | `64K` |
+| Unemployment Rate | BLS | LNS14000000 | `4.1%` |
+| Average Hourly Earnings m/m | BLS | CES0500000003 | `0.3%` |
+| Federal Funds Rate | Fed | pressreleases/monetaryYYYYMMDDa.htm (→ a1 implementation note), upper bound | `4.25%` |
+| Advance/Prelim/Final GDP q/q | BEA* | NIPA T10101 line "Gross domestic product" | `4.3%` |
+| GDP Price Index q/q | BEA* | NIPA T10107 | `2.1%` |
+| PCE / Core PCE Price Index m/m | BEA* | NIPA T20807 | `0.2%` |
+| Personal Income / Spending m/m | BEA* | NIPA T20600 (m/m of levels) | `0.4%` |
+
+\* needs the optional `BEA_API_KEY` secret; without it these return nothing.
+
+**No official mapping** (FRED or blank): Unemployment Claims (DOL's official
+ETA-539 data lags the Thursday release by weeks → stays on FRED ICSA), ISM,
+UoM, ADP, JOLTS, Retail Sales, Durables, housing, and every non-USD event.
+calendar_check logs `no official mapping for <ccy> <title>` for each.
+
+**Freshness guard:** a value is accepted only if its reference period is the
+one this release covers (monthly → the month before the release month, GDP →
+the last completed quarter + BEA's "Last Revised" date for 2nd/3rd estimates,
+FOMC → page dated the decision day). A stale value never posts; the card is
+held and falls back as before.
+
+**Missing-actual alarm:** a High-impact USD release still without an actual
+30 min after the print logs a `WARNING` and, when a source is mapped, sends one
+ops Telegram DM (`OPS_TG_BOT_TOKEN`/`OPS_TG_CHAT_ID`, env-gated). Config:
+`calendar.official_actuals` in `config/schedule.yaml`.
 
 ## Self-monitoring
 

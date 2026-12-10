@@ -1,0 +1,73 @@
+{
+ "BEAAPI": {
+  "Request": {
+   "RequestParam": [
+    {
+     "ParameterName": "TABLENAME",
+     "ParameterValue": "T20807"
+    }
+   ]
+  },
+  "Results": {
+   "Statistic": "NIPA Table",
+   "UTCProductionTime": "2026-12-23T13:30:00.000",
+   "Dimensions": [],
+   "Data": [
+    {
+     "TableName": "T20807",
+     "SeriesCode": "DPCERG",
+     "LineNumber": "1",
+     "LineDescription": "Personal consumption expenditures (PCE)",
+     "TimePeriod": "2026M09",
+     "METRIC_NAME": "Fisher Quantity Index",
+     "CL_UNIT": "Percent change, annual rate",
+     "UNIT_MULT": "0",
+     "DataValue": "0.3",
+     "NoteRef": "T20807"
+    },
+    {
+     "TableName": "T20807",
+     "SeriesCode": "DPCERG",
+     "LineNumber": "1",
+     "LineDescription": "Personal consumption expenditures (PCE)",
+     "TimePeriod": "2026M10",
+     "METRIC_NAME": "Fisher Quantity Index",
+     "CL_UNIT": "Percent change, annual rate",
+     "UNIT_MULT": "0",
+     "DataValue": "0.2",
+     "NoteRef": "T20807"
+    },
+    {
+     "TableName": "T20807",
+     "SeriesCode": "DPCCRG",
+     "LineNumber": "25",
+     "LineDescription": "PCE excluding food and energy",
+     "TimePeriod": "2026M09",
+     "METRIC_NAME": "Fisher Quantity Index",
+     "CL_UNIT": "Percent change, annual rate",
+     "UNIT_MULT": "0",
+     "DataValue": "0.2",
+     "NoteRef": "T20807"
+    },
+    {
+     "TableName": "T20807",
+     "SeriesCode": "DPCCRG",
+     "LineNumber": "25",
+     "LineDescription": "PCE excluding food and energy",
+     "TimePeriod": "2026M10",
+     "METRIC_NAME": "Fisher Quantity Index",
+     "CL_UNIT": "Percent change, annual rate",
+     "UNIT_MULT": "0",
+     "DataValue": "0.3",
+     "NoteRef": "T20807"
+    }
+   ],
+   "Notes": [
+    {
+     "NoteRef": "T20807",
+     "NoteText": "Table 2.8.7. Percent Change From Preceding Month in Prices for Personal Consumption Expenditures - LastRevised: November 25, 2026"
+    }
+   ]
+  }
+ }
+}

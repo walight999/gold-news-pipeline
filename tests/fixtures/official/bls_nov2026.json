@@ -1,0 +1,306 @@
+{
+ "status": "REQUEST_SUCCEEDED",
+ "responseTime": 21,
+ "message": [],
+ "Results": {
+  "series": [
+   {
+    "seriesID": "CUSR0000SA0",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "338.300",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "337.476",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2026",
+      "period": "M09",
+      "periodName": "September",
+      "value": "336.298",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "CUSR0000SA0L1E",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "340.920",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "339.900",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2026",
+      "period": "M09",
+      "periodName": "September",
+      "value": "338.896",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "CUUR0000SA0",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "337.700",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "337.511",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2025",
+      "period": "M12",
+      "periodName": "December",
+      "value": "328.500",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2025",
+      "period": "M11",
+      "periodName": "November",
+      "value": "328.000",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "CUUR0000SA0L1E",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "339.900",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "339.921",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2025",
+      "period": "M11",
+      "periodName": "November",
+      "value": "330.400",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "CES0000000001",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "159279",
+      "footnotes": [
+       {
+        "code": "P",
+        "text": "preliminary"
+       }
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "159215",
+      "footnotes": [
+       {
+        "code": "P",
+        "text": "preliminary"
+       }
+      ]
+     },
+     {
+      "year": "2026",
+      "period": "M09",
+      "periodName": "September",
+      "value": "159071",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "LNS14000000",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "4.1",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "4.1",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2026",
+      "period": "M09",
+      "periodName": "September",
+      "value": "4.2",
+      "footnotes": [
+       {}
+      ]
+     },
+     {
+      "year": "2025",
+      "period": "M13",
+      "periodName": "Annual",
+      "value": "9.9",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "CES0500000003",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "38.13",
+      "footnotes": [
+       {
+        "code": "P",
+        "text": "preliminary"
+       }
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "38.02",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "WPSFD4",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "160.414",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "160.254",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   },
+   {
+    "seriesID": "WPSFD49104",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "156.583",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true"
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "156.740",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

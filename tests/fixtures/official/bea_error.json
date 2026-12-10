@@ -1,0 +1,11 @@
+{
+ "BEAAPI": {
+  "Request": {},
+  "Results": {
+   "Error": {
+    "APIErrorCode": "3",
+    "APIErrorDescription": "The dataset requested requires parameter UserID"
+   }
+  }
+ }
+}

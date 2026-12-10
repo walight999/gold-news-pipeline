@@ -1,0 +1,42 @@
+{
+ "status": "REQUEST_SUCCEEDED",
+ "responseTime": 21,
+ "message": [],
+ "Results": {
+  "series": [
+   {
+    "seriesID": "CUSR0000SA0",
+    "data": [
+     {
+      "year": "2026",
+      "period": "M11",
+      "periodName": "November",
+      "value": "338.300",
+      "footnotes": [
+       {}
+      ],
+      "latest": "true",
+      "calculations": {
+       "net_changes": {},
+       "pct_changes": {
+        "1": "0.3",
+        "3": "0.9",
+        "6": "1.5",
+        "12": "2.9"
+       }
+      }
+     },
+     {
+      "year": "2026",
+      "period": "M10",
+      "periodName": "October",
+      "value": "337.476",
+      "footnotes": [
+       {}
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

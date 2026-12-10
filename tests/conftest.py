@@ -85,3 +85,19 @@ def _no_spot_network(monkeypatch):
     from src import spot_feed
     monkeypatch.setattr(spot_feed, "current_spot", lambda *a, **k: None)
     monkeypatch.setattr(spot_feed, "_curl", lambda *a, **k: None)   # → minute_series None
+
+
+@pytest.fixture(autouse=True)
+def _no_official_actuals_network(monkeypatch):
+    """Tests never hit BLS / federalreserve.gov / BEA: every request raises,
+    which the provider turns into None (also exercises the failure path).
+    Tests that need a source patch _http_get / _http_post_json themselves."""
+    from src import official_actuals
+
+    def _blocked(*a, **k):
+        raise RuntimeError("network disabled in tests")
+
+    monkeypatch.setattr(official_actuals, "_http_get", _blocked)
+    monkeypatch.setattr(official_actuals, "_http_post_json", _blocked)
+    monkeypatch.delenv("BLS_API_KEY", raising=False)
+    monkeypatch.delenv("BEA_API_KEY", raising=False)
