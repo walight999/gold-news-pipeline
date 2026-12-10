@@ -1,0 +1,61 @@
+{
+ "BEAAPI": {
+  "Request": {
+   "RequestParam": [
+    {
+     "ParameterName": "TABLENAME",
+     "ParameterValue": "T10101"
+    }
+   ]
+  },
+  "Results": {
+   "Statistic": "NIPA Table",
+   "UTCProductionTime": "2026-12-23T13:30:00.000",
+   "Dimensions": [],
+   "Data": [
+    {
+     "TableName": "T10101",
+     "SeriesCode": "A191RL",
+     "LineNumber": "1",
+     "LineDescription": "Gross domestic product",
+     "TimePeriod": "2026Q2",
+     "METRIC_NAME": "Fisher Quantity Index",
+     "CL_UNIT": "Percent change, annual rate",
+     "UNIT_MULT": "0",
+     "DataValue": "3.8",
+     "NoteRef": "T10101"
+    },
+    {
+     "TableName": "T10101",
+     "SeriesCode": "A191RL",
+     "LineNumber": "1",
+     "LineDescription": "Gross domestic product",
+     "TimePeriod": "2026Q3",
+     "METRIC_NAME": "Fisher Quantity Index",
+     "CL_UNIT": "Percent change, annual rate",
+     "UNIT_MULT": "0",
+     "DataValue": "4.3",
+     "NoteRef": "T10101"
+    },
+    {
+     "TableName": "T10101",
+     "SeriesCode": "DPCERL",
+     "LineNumber": "2",
+     "LineDescription": "Personal consumption expenditures",
+     "TimePeriod": "2026Q3",
+     "METRIC_NAME": "Fisher Quantity Index",
+     "CL_UNIT": "Percent change, annual rate",
+     "UNIT_MULT": "0",
+     "DataValue": "3.5",
+     "NoteRef": "T10101"
+    }
+   ],
+   "Notes": [
+    {
+     "NoteRef": "T10101",
+     "NoteText": "Table 1.1.1. Percent Change From Preceding Period in Real Gross Domestic Product - LastRevised: December 23, 2026 - Next Release Date: January 28, 2027"
+    }
+   ]
+  }
+ }
+}

@@ -47,7 +47,14 @@ throttle on the T-15 window; cron-job.org now drives `calendar_check` every
 - `calendar_check` is **active for BOTH pre- and post-release**
   (`calendar.pre_release_enabled: true`). Pre = T-15 upcoming card (window
   [15,25) min, broad `pre_release_currencies` + High/Medium, deduped by sent_log
-  `precal:{id}`); post = Released News (FRED actuals + XAU reaction).
+  `precal:{id}`); post = Released News (actuals + XAU reaction).
+- **Actuals since 2026-12-10 = official agencies** (`official_actuals.py`: BLS API
+  v2 / Fed FOMC statement page / BEA API w/ optional `BEA_API_KEY`) → FRED →
+  directional. The FF calendar PAGE 403s automated access since ~2026-12-02 —
+  do NOT work around it; its scrape is off (`calendar.ff_actuals_scrape_enabled`).
+  Exact reference-period freshness guard; High USD release with no actual
+  >30 min → WARNING + ops Telegram (`calendar.official_actuals`). README has the
+  coverage table.
 - `calendar_daily` sends ONE card/day at 04:40 ICT (21:40 UTC, the "main" slot;
   the early 00:05 slot is unscheduled). Driven on time by a cron-job.org job.
 - `ff_gas_thisweek`/`ff_gas_weekly` are **disabled** (they only fed the retired
@@ -282,6 +289,7 @@ with no 15m bar show as ⏳ pending, not wrong.
 
 `GSHEET_ID`, `GSHEET_CREDS`, `LINE_CHANNEL_TOKEN`, `LINE_NEWS_TARGET`,
 `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `FRED_API_KEY`, `APIFY_TOKEN`,
+(optional `BLS_API_KEY`, `BEA_API_KEY` for official actuals),
 `GAS_WEBAPP_URL`, `GAS_WEBAPP_TOKEN`, and X: `X_API_KEY` `X_API_SECRET`
 `X_ACCESS_TOKEN` `X_ACCESS_TOKEN_SECRET` (OAuth 1.0a, @tradetongkam, Read+Write).
 

@@ -187,6 +187,23 @@ calendar:
   post_release_window_low_min:  -180
   post_release_window_high_min:    0
 
+  # Released-card ACTUALS (2026-12-10). The FF calendar web page answers every
+  # automated request with HTTP 403 since ~2026-12-02; FF refuses automated
+  # access and we do not work around it. Actuals now come from the publishing
+  # agencies (src/official_actuals.py): BLS API v2 (CPI/PPI/jobs), the Fed's
+  # FOMC statement page (Federal Funds Rate), BEA API (GDP/PCE, needs the
+  # optional BEA_API_KEY secret) → then FRED → directional-only. The old FF
+  # page scrape stays in the code but only runs when this flag is true.
+  ff_actuals_scrape_enabled: false
+  official_actuals:
+    enabled: true
+    timeout_s: 8
+    # WARNING log (+ ops Telegram ping when a source is mapped) when a
+    # High-impact release in these currencies has no actual this long after
+    # the print — the FF-403 outage was silent because the workflow stayed green.
+    missing_actual_alert_min: 30
+    missing_actual_alert_currencies: [USD]
+
 speech:
   # Speech / statement watcher (src/speech_watch.py): FOMC statement + press
   # conference, Fed Chair / FOMC members, President Trump, ECB / BOE / BOJ

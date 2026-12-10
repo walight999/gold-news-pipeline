@@ -41,6 +41,10 @@ def _run_check(monkeypatch, s, events, now):
 
     from src import ff_scraper, spot_feed
     src_cfg, kw_cfg, sched_cfg = m._load_configs()
+    # These tests feed actuals through the (patched) FF page scrape, which is
+    # opt-in since 2026-12-10 (FF 403s automated access) — turn it on here.
+    sched_cfg = {**sched_cfg, "calendar": {**sched_cfg.get("calendar", {}),
+                                           "ff_actuals_scrape_enabled": True}}
     monkeypatch.setattr(m, "_load_configs", lambda: (src_cfg, kw_cfg, sched_cfg))
     monkeypatch.setattr(m, "is_weekend_ict", lambda *a, **k: False)
     monkeypatch.setattr(m, "is_quiet_hours_ict", lambda *a, **k: False)

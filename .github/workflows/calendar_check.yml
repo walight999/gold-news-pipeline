@@ -36,6 +36,13 @@ jobs:
       GSHEET_ID:          ${{ secrets.GSHEET_ID }}
       GSHEET_CREDS:       ${{ secrets.GSHEET_CREDS }}
       FRED_API_KEY:       ${{ secrets.FRED_API_KEY }}
+      # Official actuals (src/official_actuals.py). Both OPTIONAL: BLS works
+      # keyless at a lower daily limit; BEA (GDP/PCE) returns nothing without it.
+      BLS_API_KEY:        ${{ secrets.BLS_API_KEY }}
+      BEA_API_KEY:        ${{ secrets.BEA_API_KEY }}
+      # Ops Telegram DM for "High-impact release still has no actual" (env-gated).
+      OPS_TG_BOT_TOKEN:   ${{ secrets.OPS_TG_BOT_TOKEN }}
+      OPS_TG_CHAT_ID:     ${{ secrets.OPS_TG_CHAT_ID }}
       # Thai "what this print means for gold" explainer on Released-News cards
       # (Claude Haiku → Gemini). Without these the card silently degrades to
       # directional-only. Env-gated no-op when unset.

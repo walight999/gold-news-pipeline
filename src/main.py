@@ -23,6 +23,7 @@ from typing import Any
 import yaml
 
 from . import calendar as cal
+from . import official_actuals
 from . import content_log, daily_brief, speaker_burst, speech_watch, dedup, delivery_stats, digest, drive_upload, fb_publish, fred, health, image_gen, macro_push, news_alert, ops_alert, price_feed, scorecard, scorer, social_feed, telegram_news, translator, video_brief, weekly_report
 from .fetcher import fetch_all, plan_fetch
 from .line_client import (
@@ -2957,6 +2958,102 @@ def _push_calendar_groups(line, target, pending, sched_cfg, store, *,
 from datetime import timedelta as _timedelta   # noqa: E402
 
 _ACTUAL_WAIT = _timedelta(minutes=8)
+
+
+# --- official actuals (2026-12-10) -----------------------------------------
+# FF's calendar page now 403s every automated request, so Released-card actuals
+# come from the publishing agencies (src/official_actuals.py). These helpers
+# keep run_calendar_check readable; all are best-effort.
+ACTUAL_ROUTE = POST_NAME_ROUTE          # marker rows, out of delivery stats
+_MISSING_ACTUAL_ALERT_MIN = 30
+_MISSING_ACTUAL_CURRENCIES = ("USD",)
+
+
+def _official_provider(cal_cfg: dict) -> "official_actuals.OfficialActuals | None":
+    oc = cal_cfg.get("official_actuals") or {}
+    if not oc.get("enabled", True):
+        return None
+    try:
+        return official_actuals.OfficialActuals(
+            timeout=float(oc.get("timeout_s", official_actuals.DEFAULT_TIMEOUT_S)))
+    except Exception:
+        log.exception("official_actuals provider init failed")
+        return None
+
+
+def _ff_scrape_disabled_mark(store) -> None:
+    """The FF page scrape no longer runs for actuals, so its failure streak in
+    source_state would stay frozen at its last (403) value and keep
+    `ff_scraper_dead` open forever. Reset it once, labelled 'disabled'."""
+    try:
+        from . import ff_scraper
+        row = store.get("source_state", (ff_scraper.FF_SCRAPER_SOURCE_ID,)) or {}
+        if row and str(row.get("consecutive_errors") or "0") != "0":
+            row = dict(row)
+            row.update({"consecutive_errors": "0", "items_last_hour": "disabled",
+                        "updated_at": iso_utc(now_utc())})
+            store.upsert("source_state", row)
+            log.info("FF page scrape disabled for actuals — reset its health streak")
+    except Exception:
+        log.exception("ff scrape streak reset failed")
+
+
+def _actual_marker_key(ev) -> str:
+    return f"actual:{ev.event_id}"
+
+
+def _mark_actual_resolved(store, ev) -> None:
+    try:
+        if not store.get("sent_log", (_actual_marker_key(ev), ACTUAL_ROUTE)):
+            store.upsert("sent_log", {"event_id": _actual_marker_key(ev),
+                                      "route_type": ACTUAL_ROUTE,
+                                      "sent_ts": iso_utc(now_utc()), "line_status": "marker"})
+    except Exception:
+        log.exception("actual marker write failed")
+
+
+def _warn_missing_actuals(store, events, cal_cfg: dict) -> list[str]:
+    """High-impact gold-currency releases still without an actual more than
+    `missing_actual_alert_min` after the print. The 2026-12 FF-403 outage was
+    silent (green workflows, cards held then sent blank); this makes it loud.
+    Logs one WARNING per event and, for events that HAVE an official/FRED
+    mapping (i.e. a real failure, not a known gap like ISM), pings the ops
+    Telegram channel once. Returns the warned event titles."""
+    oc = cal_cfg.get("official_actuals") or {}
+    after_min = int(oc.get("missing_actual_alert_min", _MISSING_ACTUAL_ALERT_MIN))
+    ccys = {c.upper() for c in oc.get("missing_actual_alert_currencies",
+                                       _MISSING_ACTUAL_CURRENCIES)}
+    now = now_utc()
+    warned: list[str] = []
+    for ev in events:
+        if ev.impact != "High" or ev.country.upper() not in ccys:
+            continue
+        if not (ev.forecast or "").strip():
+            continue                     # no number expected (speech / statement)
+        age_min = (now - ev.dt_utc).total_seconds() / 60.0
+        if not (after_min <= age_min <= 24 * 60):
+            continue
+        if store.get("sent_log", (_actual_marker_key(ev), ACTUAL_ROUTE)):
+            continue
+        alert_key = f"actual_missing:{ev.event_id}"
+        if store.get("sent_log", (alert_key, ACTUAL_ROUTE)):
+            continue
+        mapped = official_actuals.has_mapping(ev) or (
+            ev.country.upper() == "USD" and fred.find_series_for_event(ev.title) is not None)
+        msg = (f"No actual for High-impact {ev.country} '{ev.title}' {int(age_min)} min after "
+               f"release ({iso_utc(ev.dt_utc)}) — "
+               + ("official/FRED source mapped but returned nothing (stale or down)"
+                  if mapped else "no official source mapped (known gap)"))
+        log.warning("calendar_check: %s", msg)
+        if mapped:
+            try:
+                ops_alert.send_ops_alert("⚠️ calendar actual missing\n" + msg)
+            except Exception:
+                log.exception("ops alert for missing actual failed")
+        store.upsert("sent_log", {"event_id": alert_key, "route_type": ACTUAL_ROUTE,
+                                  "sent_ts": iso_utc(now), "line_status": "marker"})
+        warned.append(ev.title)
+    return warned
 _PING_AHEAD = _timedelta(minutes=30)
 
 
@@ -3190,11 +3287,31 @@ async def run_calendar_check() -> int:
                     log.exception("telegram pre-release push failed %s", sent_key)
 
         # Post-release alerts. Priority order for actual values:
-        #   1. FRED — fast, reliable for US series (CPI/NFP/PCE/etc.)
-        #   2. FF HTML actuals — covers everything else (PMI, IFO, BoC, etc.)
-        #   3. Directional-only when both fail.
+        #   1. Official agencies (official_actuals: BLS / Fed / BEA) — the
+        #      publisher's own number, same minute, exact reference-period check.
+        #   2. FRED — US series the official provider doesn't map (claims,
+        #      retail sales, durables, housing) or when the agency is slow.
+        #   3. FF calendar-page scrape — OFF by default since 2026-12-10: FF
+        #      answers automated requests with 403 and we don't work around it
+        #      (`calendar.ff_actuals_scrape_enabled`).
+        #   4. Directional-only when nothing has the number.
         fred_key = fred.fred_api_key()
+        ff_scrape_on = bool(cal_cfg.get("ff_actuals_scrape_enabled", False))
+        official = _official_provider(cal_cfg)
         ff_actuals_cache: dict[str, str] | None = None   # lazy, once per run
+        if just_released:
+            log.info("calendar_check: actual sources = %sFRED%s",
+                     "official (BLS/Fed/BEA) → " if official is not None
+                     else "[official provider DISABLED] ",
+                     " → FF page scrape" if ff_scrape_on else " (FF page scrape disabled)")
+            if official is not None:
+                try:
+                    official.prefetch(e for e in just_released
+                                      if not store.get("sent_log", (f"postcal:{e.event_id}", "calendar_post")))
+                except Exception:
+                    log.exception("official_actuals prefetch failed")
+            if not ff_scrape_on:
+                _ff_scrape_disabled_mark(store)
         for ev in just_released:
             sent_key = f"postcal:{ev.event_id}"
             if store.get("sent_log", (sent_key, "calendar_post")):
@@ -3207,7 +3324,19 @@ async def run_calendar_check() -> int:
             actual_text = surprise = verdict = None
             actual_value: float | None = None
             surprise_floor = 0.0
-            if fred_key:
+            if official is not None:
+                if official_actuals.has_mapping(ev):
+                    oa = official.fetch(ev)
+                    if oa is not None:
+                        actual_text, actual_value = oa.actual_text, oa.actual_value
+                        surprise_floor = oa.surprise_floor
+                        log.info("calendar_check: official actual %s %s = %s (%s %s, ref %s)",
+                                 ev.country, ev.title, oa.actual_text, oa.source,
+                                 oa.series_id, oa.ref_period)
+                else:
+                    log.info("calendar_check: no official mapping for %s %s — "
+                             "FRED/directional fallback", ev.country, ev.title)
+            if actual_text is None and fred_key:
                 # Pass the release time so a stale FRED observation (not yet
                 # updated for this print) is rejected → FF/directional fallback.
                 result = fred.fetch_actual(ev.title, fred_key, release_dt=ev.dt_utc,
@@ -3216,8 +3345,8 @@ async def run_calendar_check() -> int:
                     actual_text = result.actual_text
                     actual_value = result.actual_value
                     surprise_floor = result.surprise_floor
-            # FF HTML actuals fallback for non-FRED events
-            if actual_text is None:
+            # FF HTML actuals fallback — opt-in only (see above).
+            if actual_text is None and ff_scrape_on:
                 if ff_actuals_cache is None:
                     try:
                         from . import ff_scraper
@@ -3234,6 +3363,8 @@ async def run_calendar_check() -> int:
                 if ff_actual:
                     actual_text = ff_actual
                     actual_value = fred.parse_forecast_value(ff_actual)
+            if actual_text is not None:
+                _mark_actual_resolved(store, ev)
             if (actual_text is None and (ev.forecast or "").strip()
                     and now_utc() - ev.dt_utc < _ACTUAL_WAIT):
                 # A numeric release whose actual isn't published yet: wait for
@@ -3354,6 +3485,11 @@ async def run_calendar_check() -> int:
                 store, pending_post, (src_cfg.get("squawk") or {}).get("release_posts"))
         except Exception:
             log.exception("x_release failed")
+
+    try:
+        _warn_missing_actuals(store, relevant, cal_cfg)
+    except Exception:
+        log.exception("missing-actual check failed")
 
     # Speech / statement cards (mid-way + final) from the collected quotes.
     try:
