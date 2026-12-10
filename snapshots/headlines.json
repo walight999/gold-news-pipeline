@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-09T14:36:05Z",
+      "ts": "2026-12-10T05:25:59Z",
       "title": "global · Other",
-      "source": "Bbc World",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "mideast · Geopolitics",
-      "source": "Bbc World",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "mideast · Geopolitics",
-      "source": "Bbc World",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "israel · Geopolitics",
-      "source": "Bbc World",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "global · Other · risk on",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-09T14:36:05Z",
+      "ts": "2026-12-10T05:25:59Z",
       "title": "global · Other · risk off",
-      "source": "Bbc World",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-09T14:36:05Z",
-      "title": "china · Geopolitics",
-      "source": "Bbc World",
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "fed · Rate Policy",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "fed · Rate Policy · hawkish",
+      "source": "Cnbc",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "global · Other",
+      "source": "Financialjuice",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "fed · Inflation",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "us · Usd Yields",
+      "source": "Financialjuice",
       "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-10T05:25:59Z",
+      "title": "us · Jobs",
+      "source": "Financialjuice",
+      "score": 0.5,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-09T14:39:18.842076Z"
+  "written_at": "2026-12-10T05:29:31.177001Z"
 }
