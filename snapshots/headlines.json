@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-16T05:06:02Z",
+      "ts": "2026-12-16T16:11:28Z",
       "title": "global · Other",
-      "source": "Bbc World",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T05:06:02Z",
+      "ts": "2026-12-16T16:11:28Z",
+      "title": "fed · Rate Policy",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T16:11:28Z",
+      "title": "fed · Inflation",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T16:11:28Z",
       "title": "global · Other",
-      "source": "Bbc World",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T05:06:02Z",
+      "ts": "2026-12-16T16:11:28Z",
+      "title": "us · Jobs",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T16:11:28Z",
+      "title": "fed · Rate Policy · hawkish",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T16:11:28Z",
+      "title": "fed · Inflation · hawkish",
+      "source": "Financialjuice",
+      "score": 0.5,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T16:11:28Z",
       "title": "global · Other",
-      "source": "Bbc World",
+      "source": "Financialjuice, X Firstsquawk, X Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T05:06:02Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
+      "ts": "2026-12-16T16:11:28Z",
+      "title": "fed · Rate Policy",
+      "source": "Financialjuice",
+      "score": 1.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T05:06:02Z",
-      "title": "global · Other",
-      "source": "Bbc World, Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T05:06:02Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T05:06:02Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T05:06:02Z",
-      "title": "global · Other · risk on",
-      "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T05:06:02Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T05:06:02Z",
+      "ts": "2026-12-16T16:11:28Z",
       "title": "global · Other · risk off",
-      "source": "Bbc World",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-16T05:09:29.492221Z"
+  "written_at": "2026-12-16T16:14:20.332027Z"
 }
