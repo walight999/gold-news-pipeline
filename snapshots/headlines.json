@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-15T11:11:10Z",
+      "ts": "2026-12-16T05:06:02Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-15T11:11:10Z",
+      "ts": "2026-12-16T05:06:02Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-15T11:11:10Z",
+      "ts": "2026-12-16T05:06:02Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-15T11:11:10Z",
+      "ts": "2026-12-16T05:06:02Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-15T11:11:10Z",
+      "ts": "2026-12-16T05:06:02Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Bbc World, Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-15T11:11:10Z",
+      "ts": "2026-12-16T05:06:02Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T05:06:02Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T05:06:02Z",
       "title": "global · Other · risk on",
-      "source": "Investing Commodities",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-15T11:11:10Z",
-      "title": "fed · Rate Policy",
       "source": "Cnbc",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-15T11:11:10Z",
-      "title": "global · Other",
-      "source": "Cnbc, Investing Commodities",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-15T11:11:10Z",
-      "title": "fed · Rate Policy",
-      "source": "Investing Commodities",
-      "score": 0.5,
+      "ts": "2026-12-16T05:06:02Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-15T11:11:10Z",
-      "title": "global · Other",
-      "source": "Cnbc, Marketwatch, Investing Commodities",
+      "ts": "2026-12-16T05:06:02Z",
+      "title": "global · Other · risk off",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-15T11:12:04.180717Z"
+  "written_at": "2026-12-16T05:09:29.492221Z"
 }
