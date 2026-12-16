@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-16T16:11:28Z",
+      "ts": "2026-12-16T23:05:58Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T16:11:28Z",
-      "title": "fed · Rate Policy",
-      "source": "Financialjuice",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T16:11:28Z",
-      "title": "fed · Inflation",
-      "source": "Financialjuice",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T16:11:28Z",
+      "ts": "2026-12-16T23:05:58Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T16:11:28Z",
-      "title": "us · Jobs",
-      "source": "Financialjuice",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T16:11:28Z",
-      "title": "fed · Rate Policy · hawkish",
-      "source": "Financialjuice",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T16:11:28Z",
-      "title": "fed · Inflation · hawkish",
-      "source": "Financialjuice",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-16T16:11:28Z",
+      "ts": "2026-12-16T23:05:58Z",
       "title": "global · Other",
-      "source": "Financialjuice, X Firstsquawk, X Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T16:11:28Z",
-      "title": "fed · Rate Policy",
-      "source": "Financialjuice",
-      "score": 1.5,
+      "ts": "2026-12-16T23:05:58Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-16T16:11:28Z",
-      "title": "global · Other · risk off",
-      "source": "Financialjuice",
+      "ts": "2026-12-16T23:05:58Z",
+      "title": "us · Geopolitics",
+      "source": "Bbc World",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T23:05:58Z",
+      "title": "global · Other",
+      "source": "Bbc World",
       "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T23:05:58Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T23:05:58Z",
+      "title": "mideast · Geopolitics",
+      "source": "Bbc World",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T23:05:58Z",
+      "title": "mideast · Geopolitics · risk off",
+      "source": "Bbc World",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-16T23:05:58Z",
+      "title": "ukraine · Geopolitics · risk on",
+      "source": "Bbc World",
+      "score": 0.3,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-16T16:14:20.332027Z"
+  "written_at": "2026-12-16T23:10:49.588161Z"
 }
