@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-18T00:21:41Z",
+      "ts": "2026-12-18T05:41:15Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-18T00:21:41Z",
-      "title": "us · Usd Yields",
-      "source": "Financialjuice",
+      "ts": "2026-12-18T05:41:15Z",
+      "title": "global · Other · risk off",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-18T05:41:15Z",
+      "title": "russia · Geopolitics",
+      "source": "Bbc World",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-18T00:21:41Z",
+      "ts": "2026-12-18T05:41:15Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-18T00:21:41Z",
-      "title": "mideast · Geopolitics · risk off",
-      "source": "Financialjuice",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-18T00:21:41Z",
-      "title": "us · Usd Yields",
-      "source": "Financialjuice",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-18T00:21:41Z",
+      "ts": "2026-12-18T05:41:15Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-18T00:21:41Z",
-      "title": "israel · Geopolitics",
-      "source": "Financialjuice",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-18T00:21:41Z",
-      "title": "global · Other · risk on",
-      "source": "Financialjuice",
+      "ts": "2026-12-18T05:41:15Z",
+      "title": "global · Other",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-18T00:21:41Z",
+      "ts": "2026-12-18T05:41:15Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-18T00:21:41Z",
+      "ts": "2026-12-18T05:41:15Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-18T05:41:15Z",
+      "title": "global · Other",
+      "source": "Bbc World",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-18T05:41:15Z",
+      "title": "global · Other",
+      "source": "Bbc World",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-18T00:22:00.855106Z"
+  "written_at": "2026-12-18T05:45:15.599354Z"
 }
