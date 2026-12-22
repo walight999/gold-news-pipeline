@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-22T15:11:22Z",
+      "ts": "2026-12-22T20:56:08Z",
       "title": "global · Other",
-      "source": "Forexlive",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-22T15:11:22Z",
+      "ts": "2026-12-22T20:56:08Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-22T15:11:22Z",
-      "title": "us · Usd Yields · dovish",
-      "source": "Forexlive",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-22T15:11:22Z",
-      "title": "pboc · Gold Flow",
-      "source": "Forexlive",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-22T15:11:22Z",
-      "title": "ecb · Rate Policy · hawkish",
-      "source": "Forexlive",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-22T15:11:22Z",
-      "title": "boj · Rate Policy · hawkish",
-      "source": "Forexlive",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-22T15:11:22Z",
-      "title": "wgc · Gold Flow",
-      "source": "Forexlive",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-22T15:11:22Z",
-      "title": "fed · Rate Policy · hawkish",
-      "source": "Forexlive",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-22T15:11:22Z",
-      "title": "us · Inflation · hawkish",
-      "source": "Forexlive",
-      "score": 0.5,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-22T15:11:22Z",
+      "ts": "2026-12-22T20:56:08Z",
       "title": "global · Other",
-      "source": "Forexlive",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-22T20:56:08Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-22T20:56:08Z",
+      "title": "global · Other",
+      "source": "Cnbc, Investing Commodities",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-22T20:56:08Z",
+      "title": "global · Other · risk off",
+      "source": "Investing Commodities",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-22T20:56:08Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-22T20:56:08Z",
+      "title": "global · Other · risk off",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-22T20:56:08Z",
+      "title": "us · Geopolitics",
+      "source": "Investing Commodities",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-22T20:56:08Z",
+      "title": "global · Other",
+      "source": "Investing Commodities",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-22T15:14:00.653419Z"
+  "written_at": "2026-12-22T20:58:20.714768Z"
 }
