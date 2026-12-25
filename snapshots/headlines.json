@@ -2,70 +2,70 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-25T01:31:37Z",
-      "title": "global · Other · risk on",
-      "source": "Financialjuice",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-25T01:31:37Z",
-      "title": "us · Geopolitics",
-      "source": "Financialjuice",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-25T01:31:37Z",
+      "ts": "2026-12-25T08:35:59Z",
       "title": "global · Other",
       "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-25T01:31:37Z",
-      "title": "us · Growth",
-      "source": "Financialjuice",
-      "score": 0.2,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-25T01:31:37Z",
+      "ts": "2026-12-25T08:35:59Z",
       "title": "global · Other",
       "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-25T01:31:37Z",
+      "ts": "2026-12-25T08:35:59Z",
       "title": "boj · Rate Policy",
       "source": "Financialjuice",
       "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-25T01:31:37Z",
+      "ts": "2026-12-25T08:35:59Z",
       "title": "boe · Rate Policy",
       "source": "Financialjuice",
       "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-25T01:31:37Z",
+      "ts": "2026-12-25T08:35:59Z",
       "title": "ecb · Rate Policy",
       "source": "Financialjuice",
       "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-25T01:31:37Z",
+      "ts": "2026-12-25T08:35:59Z",
       "title": "fed · Rate Policy",
       "source": "Financialjuice",
       "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-25T01:31:37Z",
+      "ts": "2026-12-25T08:35:59Z",
+      "title": "global · Other",
+      "source": "Financialjuice",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-25T08:35:59Z",
+      "title": "global · Other · risk on",
+      "source": "Financialjuice",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-25T08:35:59Z",
+      "title": "us · Usd Yields",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-25T08:35:59Z",
       "title": "global · Other",
       "source": "Financialjuice",
       "score": 0.1,
@@ -73,5 +73,5 @@
     }
   ],
   "count": 10,
-  "written_at": "2026-12-25T01:33:23.977367Z"
+  "written_at": "2026-12-25T08:38:35.755431Z"
 }
