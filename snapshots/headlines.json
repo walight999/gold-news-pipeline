@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-29T02:11:36Z",
+      "ts": "2026-12-29T09:46:19Z",
       "title": "mideast · Geopolitics",
       "source": "Cnbc",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T02:11:36Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T02:11:36Z",
-      "title": "global · Other",
-      "source": "Investing Cb",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T02:11:36Z",
-      "title": "japan · Growth",
-      "source": "Investing Cb",
-      "score": 0.2,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T02:11:36Z",
-      "title": "global · Other",
-      "source": "Cnbc, Investing Cb",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T02:11:36Z",
+      "ts": "2026-12-29T09:46:19Z",
       "title": "us · Usd Yields",
       "source": "Cnbc",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T02:11:36Z",
-      "title": "us · Geopolitics",
-      "source": "Investing Commodities",
-      "score": 0.3,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T02:11:36Z",
+      "ts": "2026-12-29T09:46:19Z",
       "title": "global · Other",
-      "source": "Cnbc, Investing Cb",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T02:11:36Z",
-      "title": "israel · Geopolitics · risk off",
-      "source": "Investing Commodities",
+      "ts": "2026-12-29T09:46:19Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T09:46:19Z",
+      "title": "mideast · Geopolitics · hawkish",
+      "source": "Cnbc",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T02:11:36Z",
+      "ts": "2026-12-29T09:46:19Z",
       "title": "global · Other",
       "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T09:46:19Z",
+      "title": "china · Geopolitics",
+      "source": "Cnbc",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T09:46:19Z",
+      "title": "mideast · Geopolitics",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T09:46:19Z",
+      "title": "global · Other",
+      "source": "Cnbc, Financialjuice",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T09:46:19Z",
+      "title": "global · Other",
+      "source": "Cnbc, Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-29T02:11:42.387237Z"
+  "written_at": "2026-12-29T09:52:57.118850Z"
 }
