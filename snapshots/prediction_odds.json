@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-27T23:34:23.387416+00:00",
+  "ts": "2026-12-29T02:50:59.639535+00:00",
   "odds": {
-    "fed_decision": 0.085,
+    "fed_decision": 0.115,
     "fed_cuts_2026": 0.9985,
-    "emergency_cut": 0.0025,
-    "recession": 0.0085,
+    "emergency_cut": 0.003,
+    "recession": 0.009,
     "shutdown": 0.0015,
-    "gold_target": 0.755
+    "gold_target": 0.27
   }
 }
