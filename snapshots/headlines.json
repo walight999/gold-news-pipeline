@@ -2,70 +2,70 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-29T17:41:39Z",
-      "title": "israel · Geopolitics · risk off",
-      "source": "Bbc World",
+      "ts": "2026-12-29T23:06:08Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T23:06:08Z",
+      "title": "mideast · Geopolitics · hawkish",
+      "source": "Cnbc",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T17:41:39Z",
+      "ts": "2026-12-29T23:06:08Z",
       "title": "global · Other",
-      "source": "Bbc World",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T17:41:39Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T17:41:39Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T17:41:39Z",
-      "title": "global · Other",
-      "source": "Bbc World",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T17:41:39Z",
-      "title": "us · Geopolitics · risk off",
-      "source": "Bbc World",
+      "ts": "2026-12-29T23:06:08Z",
+      "title": "china · Geopolitics",
+      "source": "Cnbc",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T17:41:39Z",
+      "ts": "2026-12-29T23:06:08Z",
       "title": "global · Other",
-      "source": "Bbc World, Financialjuice",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T17:41:39Z",
-      "title": "global · Other · risk off",
-      "source": "Bbc World, Financialjuice",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T17:41:39Z",
+      "ts": "2026-12-29T23:06:08Z",
       "title": "global · Other",
-      "source": "Financialjuice",
+      "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T17:41:39Z",
+      "ts": "2026-12-29T23:06:08Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T23:06:08Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T23:06:08Z",
+      "title": "global · Other",
+      "source": "Cnbc",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-29T23:06:08Z",
       "title": "global · Other",
       "source": "Financialjuice",
       "score": 0.1,
@@ -73,5 +73,5 @@
     }
   ],
   "count": 10,
-  "written_at": "2026-12-29T17:44:23.113465Z"
+  "written_at": "2026-12-29T23:09:38.539080Z"
 }
