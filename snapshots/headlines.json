@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Cnbc, Investing Cb",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
+      "title": "global · Other",
+      "source": "Investing Cb",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-30T03:36:09Z",
       "title": "mideast · Geopolitics · hawkish",
       "source": "Cnbc",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
       "title": "global · Other",
       "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
       "title": "china · Geopolitics",
       "source": "Cnbc",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
+      "title": "global · Other",
+      "source": "Cnbc, Investing Cb",
+      "score": 0.1,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-30T03:36:09Z",
       "title": "global · Other",
       "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
       "title": "global · Other",
       "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
       "title": "global · Other",
       "source": "Cnbc",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-29T23:06:08Z",
+      "ts": "2026-12-30T03:36:09Z",
       "title": "global · Other",
       "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T23:06:08Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-29T23:06:08Z",
-      "title": "global · Other",
-      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-29T23:09:38.539080Z"
+  "written_at": "2026-12-30T03:39:10.156171Z"
 }
