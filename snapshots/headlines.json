@@ -2,76 +2,76 @@
   "status": "ok",
   "headlines": [
     {
-      "ts": "2026-12-30T03:36:09Z",
+      "ts": "2026-12-30T11:31:45Z",
       "title": "global · Other",
-      "source": "Cnbc, Investing Cb",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-30T03:36:09Z",
-      "title": "global · Other",
-      "source": "Investing Cb",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-30T03:36:09Z",
-      "title": "mideast · Geopolitics · hawkish",
-      "source": "Cnbc",
+      "ts": "2026-12-30T11:31:45Z",
+      "title": "us · Geopolitics · risk off",
+      "source": "Financialjuice",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-30T03:36:09Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
-      "xau_relevant": false
-    },
-    {
-      "ts": "2026-12-30T03:36:09Z",
-      "title": "china · Geopolitics",
-      "source": "Cnbc",
+      "ts": "2026-12-30T11:31:45Z",
+      "title": "israel · Geopolitics",
+      "source": "Financialjuice",
       "score": 0.3,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-30T03:36:09Z",
+      "ts": "2026-12-30T11:31:45Z",
+      "title": "mideast · Geopolitics",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-30T11:31:45Z",
       "title": "global · Other",
-      "source": "Cnbc, Investing Cb",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-30T03:36:09Z",
-      "title": "global · Other",
-      "source": "Cnbc",
+      "ts": "2026-12-30T11:31:45Z",
+      "title": "global · Other · dovish",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-30T03:36:09Z",
+      "ts": "2026-12-30T11:31:45Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-30T03:36:09Z",
-      "title": "global · Other",
-      "source": "Cnbc",
-      "score": 0.1,
+      "ts": "2026-12-30T11:31:45Z",
+      "title": "fed · Rate Policy",
+      "source": "Financialjuice",
+      "score": 0.5,
       "xau_relevant": false
     },
     {
-      "ts": "2026-12-30T03:36:09Z",
+      "ts": "2026-12-30T11:31:45Z",
+      "title": "us · Usd Yields",
+      "source": "Financialjuice",
+      "score": 0.3,
+      "xau_relevant": false
+    },
+    {
+      "ts": "2026-12-30T11:31:45Z",
       "title": "global · Other",
-      "source": "Cnbc",
+      "source": "Financialjuice",
       "score": 0.1,
       "xau_relevant": false
     }
   ],
   "count": 10,
-  "written_at": "2026-12-30T03:39:10.156171Z"
+  "written_at": "2026-12-30T11:35:33.410700Z"
 }
